@@ -57,3 +57,8 @@ The [ethical-design audit](ETHICS.md) records the patterns reviewed, fixes, and 
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 - [UN SDG 4](https://sdgs.un.org/goals/goal4)
 - [UN SDG 10](https://sdgs.un.org/goals/goal10)
+
+## License
+
+- Code: [MIT](LICENSE)
+- Lesson texts, illustrations and other content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
