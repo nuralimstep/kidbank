@@ -1,0 +1,10 @@
+node_modules
+dist
+cook
+.agents
+.aws
+.codex
+*.tsbuildinfo
+.env*
+.vercel
+.kidbank-dev
